@@ -3,7 +3,7 @@ layout: default
 title: Assertion
 parent: Bricks
 grand_parent: Reference
-nav_order: 1
+nav_order: 3
 ---
 
 # Assertion
