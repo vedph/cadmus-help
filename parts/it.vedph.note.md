@@ -9,7 +9,7 @@ nav_order: 3
 # Note Part
 
 - 🔑 `it.vedph.note`
-- ⚙️ [model](https://github.com/vedph/cadmus-core/blob/master/docs/models/general/note.md)
+- ⚙️ [model](https://github.com/vedph/cadmus-core/blob/master/docs/models/general/note-part.md)
 - 🎯 Free text note in [Markdown](https://www.markdownguide.org) format. Often this part gets a role ID when your item needs multiple free text annotations. For instance, a manuscript item might have a note part for editorial annotations side by side to another note part with role=history including the text with its history.
 
 ![note](img/note01.png)

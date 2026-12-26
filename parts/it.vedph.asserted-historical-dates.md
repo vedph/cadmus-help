@@ -9,7 +9,7 @@ nav_order: 1
 # Asserted Historical Dates Part
 
 - 🔑 `it.vedph.asserted-historical-dates`
-- ⚙️ [model](https://github.com/vedph/cadmus-core/blob/master/docs/models/general/asserted-historical-dates.md)
+- ⚙️ [model](https://github.com/vedph/cadmus-core/blob/master/docs/models/general/asserted-historical-dates-part.md)
 - 🎯 One or more [dates](../bricks/historical-date.md) with optional [assertions](../bricks/assertion.md) about their certainty level.
 
 This part contains a list of [dates](../bricks/historical-date.md) with optional [assertions](../bricks/assertion.md); as such, for each date it just wraps a historical date brick and an assertion brick.
