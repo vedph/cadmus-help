@@ -3,7 +3,7 @@ layout: default
 title: Pin Links
 parent: Bricks
 grand_parent: Reference
-nav_order: 6
+nav_order: 22
 ---
 
 # Pin Links

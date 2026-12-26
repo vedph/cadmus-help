@@ -10,3 +10,4 @@ has_toc: false
 
 - [bricks](bricks/index.md)
 - [parts](parts/index.md)
+- [fragments](fragments/index.md)

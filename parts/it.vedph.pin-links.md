@@ -3,7 +3,7 @@ layout: default
 title: Pin Links
 parent: Parts
 grand_parent: Reference
-nav_order: 4
+nav_order: 46
 ---
 
 # Pin Links Part
@@ -11,6 +11,8 @@ nav_order: 4
 - 🔑 `it.vedph.pin-links`
 - ⚙️ [model](https://github.com/vedph/cadmus-core/blob/master/docs/models/general/pin-links-part.md)
 - 🎯 Links to internal, external or taxonomic resources.
+
+![pin links](img/pin-links01.png)
 
 The pin links part derives its "pin" prefix from its application to internal links, but it's a generic and flexible part to link an item (or part, when used in bricks) to any resource, using ["composite links"](https://vedph.github.io/cadmus-doc/linking/links.html).
 
