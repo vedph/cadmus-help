@@ -95,3 +95,28 @@ You can type a date either way and switch at any moment between textual and visu
 - **dubious** is used to represent a doubtful date ("?").
 
 > 💡 The softened text to the right of the date text box is the computed numeric value for that date. This can be used internally to sort dates having this structure and is displayed as a reference.
+
+## Text Syntax
+
+The text of a date is one datation (a **point**), or two datations separated by `--` (a **range**). In a range, one of the datations can be missing: `-- 23 AD` is a _terminus ante_, `23 AD --` a _terminus post_.
+
+Each datation has these components, in this order. Only the value is required:
+
+1. **about**: `c.`, `ca.`, `ca`, `circa`.
+2. **day** and **month**: `12 May`, `May`. A day requires a month. The month is a full or abbreviated name, in English or Italian (`Mar`, `March`, `marzo`).
+3. **value**: a year in Arabic digits, or a century in Roman digits.
+   - _span_ (years only): two consecutive years, like `404/3`.
+   - _slide_: a point which can be anywhere between two limits, like `1230:1240` or `IV:V`. The limits can be in any order.
+4. **era**: `BC` or `AD` (or `BCE`, `CE`, `a.C.`, `d.C.`), with or without dots. When missing, it is AD; but the first datation of a range takes it from the second one, so that `250 -- 200 BC` is the same as `250 BC -- 200 BC`.
+5. **dubious**: `?`.
+6. **hint**: a short text between braces, like `{death of Marcellus}`.
+
+For instance: `c. 12 May 23 BC? {a hint}`, `810:805 BC`, `III:V -- 640 AD`.
+
+Rules:
+
+- case is ignored.
+- the second year of a span or slide can be **shortened**: `1230:40` is `1230:1240`, `1999/00` is `1999/2000`. The year is completed so that it is as close as possible to the first one. To avoid this, write all its digits: `195:90 BC` is 195-190 BC, while `195:090 BC` is 195-90 BC.
+- a span between years which are not consecutive is a slide: `1470/80` is `1470:1480`.
+- years have no sign (use the era), and there is no year 0.
+- the **whole text must be valid**. Unknown words, unknown month names, or days which do not exist in a month make the date invalid; they are never ignored.
